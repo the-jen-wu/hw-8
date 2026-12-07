@@ -1,0 +1,9 @@
+Cleaning cut the depression set from 3,208 posts to 2,373. The comparison set barely changed (5,160 to 5,116). Comparison posts run about twice as long: 88 words vs. 43, and 382 characters vs. 184.
+
+I removed URLs (keeping link text), [deleted] and [removed] placeholders, extra whitespace, empty posts, and case-insensitive duplicates. Most of the depression set's losses were whole posts appearing twice, about 1,600 lines apart. That looks like overlapping scrapes. Comparison lengths are probably inflated, since many lines join several comments with tabs.
+
+For word frequency, I used NLTK's stopwords, with two changes. I kept first-person pronouns in the counts (more on that below). I also dropped "like." It does too many jobs (verb, preposition, discourse marker) to mean much as a bare count, and it sat near the top of both lists at the same rate. Other words with matching rates, like "get" and "even," stayed in. They're real words, and the rates already show where the sets don't differ.
+
+I expected the depression set to use markedly more first person, since Rude, Gortner, and Pennebaker (2004) found that depressed students used "I" more in their writing. Turns out everyone on Reddit talks about themselves: "I" is the top word in both sets. But the depression set uses "I" about 1.8 times as often (82.7 vs. 46.2 per 1,000 non-stopword tokens), and "me" 2.3 times as often. "My" is about equal. The "me" gap is the interesting one, since that's the self as the one being acted on. The comparison set mixes fitness and parenting, though, so some of this is topic and register, not depression.
+
+Reference: Rude, S., Gortner, E.-M., & Pennebaker, J. (2004). Language use of depressed and depression-vulnerable college students. Cognition and Emotion, 18(8), 1121-1133.

@@ -1,0 +1,26 @@
+=== Reddit dataset comparison ===
+
+dp_posts before cleaning: 3208
+dp_posts after cleaning: 2373
+nondp_posts before cleaning: 5160
+nondp_posts after cleaning: 5116
+
+Post counts
+    dp_posts: 2373.000
+    nondp_posts: 5116.000
+    diff (b - a): 2743.000
+    ratio (b / a): 2.156
+
+Average word count
+    dp_posts: 42.646
+    nondp_posts: 88.228
+    diff (b - a): 45.582
+    ratio (b / a): 2.069
+
+Average character count
+    dp_posts: 184.108
+    nondp_posts: 381.540
+    diff (b - a): 197.432
+    ratio (b / a): 2.072
+
+Yo, check out top_100_words.csv!
